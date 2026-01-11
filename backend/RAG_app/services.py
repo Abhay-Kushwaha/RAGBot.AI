@@ -112,6 +112,7 @@ def load_llm(model_name="gpt-3.5-turbo", temperature=0.5, max_tokens=512):
         max_tokens=max_tokens
     )
 
+
 def _get_retriever(k=3):
     db = load_vectorstore()
     return db.as_retriever(search_kwargs={"k": k})

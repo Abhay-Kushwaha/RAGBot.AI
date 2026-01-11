@@ -38,6 +38,12 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    "drf_spectacular",
+    "drf_spectacular_sidecar",  # Optional
+
+    "rest_framework",
+    "corsheaders",
+    "django_extensions",
 
     "RAG_app",
 ]
@@ -163,6 +169,3 @@ STATICFILES_DIRS = [
 
 # ——— RAG settings (paths kept identical to your scripts)
 DB_FAISS_PATH = str(BASE_DIR / 'vectorstore' / 'db_faiss')
-
-MONGODB_URI = os.environ["MONGODB_URI"]
-MONGODB_DB = os.environ.get("MONGODB_DB", "Dropout")
