@@ -66,9 +66,8 @@ RAGBot.AI/
 
 ```bash
 cd backend
-python -m venv rag_env
-
 ## Activate the virtual environment
+python -m venv rag_env
 
 ## Windows:
 rag_env\Scripts\activate
@@ -79,7 +78,7 @@ source rag_env/bin/activate
 
 ### 2️⃣ Install backend dependencies
 ```bash
-pip install -r requirements.txt
+pip install -r req.txt
 ```
 
 ### 3️⃣ Create .env file
@@ -93,7 +92,7 @@ RAG_DATA_PATH=data
 ## ⚠️ Never commit your OpenAI API key to version control.
 ```
 
-### 4️⃣ Run the Django server
+### 4️⃣ Migrate & Run the Django server
 ```bash
 python manage.py makemigrations
 python manage.py migrate
